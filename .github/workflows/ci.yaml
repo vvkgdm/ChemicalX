@@ -20,5 +20,10 @@ jobs:
 
       - name: Run tests
         run: |
+<<<<<<< HEAD
+          echo "Running tests..."
+          echo "Node architecture: $(uname -m)"
+=======
           echo "Running tests........"
           # exit 1   # uncomment to test failure
+>>>>>>> e368fc954c258b00573d96661364e089dcac68b6

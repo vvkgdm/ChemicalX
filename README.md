@@ -27,7 +27,7 @@ built on GKE using GitHub Actions, KEDA, ArgoCD, and Kubernetes-native tooling (
 - [x] GKE cluster created
 - [x] CI namespace & quotas 
 - [x] KEDA + GitHub runners 
-- [ ] Create the pipelines to use the KEDA github runners and put the policy for the branches
-- [ ] Setting up the other repos as submodules
+- [ ] Create the pipelines to use the KEDA github runners and put the policy for the branches (In Prpogress)
+- [ ] Setting up the other repos as submodules (In Progress)
 - [ ] Otel &  observability  
 - [ ] Prometheus observability
